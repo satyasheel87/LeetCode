@@ -8,7 +8,9 @@ var characterReplacement = function (s, k) {
     let maxLength = 0
     let maxFrequency = 0
     let map = new Map()
+    
     for (let right = 0; right < s.length; right++) {
+
         map.set(s[right], (map.get(s[right]) || 0) + 1);
         maxFrequency = Math.max(maxFrequency, map.get(s[right]));
 

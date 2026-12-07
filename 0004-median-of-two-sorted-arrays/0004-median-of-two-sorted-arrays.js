@@ -28,13 +28,15 @@ var findMedianSortedArrays = function (nums1, nums2) {
 
         if (left1 > right2) {
             end = partition1 - 1;
-        } else if (left2 > right1) {
+        }
+        else if (left2 > right1) {
             start = partition1 + 1;
-        } else {
-            // Correct partition found
+        }
+        else {
             if ((m + n) % 2 === 0) {
                 return (Math.max(left1, left2) + Math.min(right1, right2)) / 2;
-            } else {
+            }
+            else {
                 return Math.max(left1, left2);
             }
         }

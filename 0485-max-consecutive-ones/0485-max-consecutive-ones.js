@@ -13,6 +13,7 @@ var findMaxConsecutiveOnes = function (nums) {
 
         if (nums[i] === 0) count = 0;
     }
-    
+
     return maxCoutn;
 };
+

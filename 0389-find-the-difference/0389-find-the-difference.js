@@ -9,7 +9,7 @@ var findTheDifference = function (s, t) {
     for (let i = 0; i < s.length; i++) {
         map.set(s[i], (map.get(s[i]) || 0) + 1);
     }
-
+    
     for (let i = 0; i < t.length; i++) {
         if (!map.has(t[i])) {
             return t[i];
@@ -21,4 +21,5 @@ var findTheDifference = function (s, t) {
             map.delete(t[i]);
         }
     }
+
 };

@@ -26,6 +26,8 @@ var guessNumber = function (n) {
         } else {
             return mid
         }
-        
     }
 };
+
+
+

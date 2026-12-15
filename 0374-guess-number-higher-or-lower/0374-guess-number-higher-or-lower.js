@@ -14,9 +14,11 @@
 var guessNumber = function (n) {
     let start = 1
     let end = n
+
     while (start <= end) {
         let mid = Math.floor((start + end) / 2)
         let response = guess(mid)
+
         if (response === -1) {
             end = mid - 1
         } else if (response === 1) {
@@ -24,5 +26,6 @@ var guessNumber = function (n) {
         } else {
             return mid
         }
+        
     }
 };

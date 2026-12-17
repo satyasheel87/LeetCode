@@ -15,6 +15,13 @@ var findLucky = function (arr) {
             lucky = Math.max(lucky, key)
         }
     }
-    
+
     return lucky
 };
+
+
+
+
+
+
+

@@ -5,12 +5,15 @@
  */
 var minimumRecolors = function (blocks, k) {
     let whiteCount = 0
+
     for (let i = 0; i < k; i++) {
         if (blocks[i] === "W") {
             whiteCount++;
         }
     }
+
     let minOperations = whiteCount;
+
     for (let i = k; i < blocks.length; i++) {
         if (blocks[i - k] === "W") {
             whiteCount--;
@@ -20,5 +23,6 @@ var minimumRecolors = function (blocks, k) {
         }
         minOperations = Math.min(minOperations, whiteCount);
     }
+    
     return minOperations;
 };

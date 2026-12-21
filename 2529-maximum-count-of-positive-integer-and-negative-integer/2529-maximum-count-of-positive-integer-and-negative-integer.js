@@ -27,7 +27,7 @@ var maximumCount = function (nums) {
 
     while (start <= end) {
         let mid = Math.floor((start + end) / 2);
-        
+
         if (nums[mid] > 0) {
             firstPositive = mid;
             end = mid - 1;
@@ -40,3 +40,6 @@ var maximumCount = function (nums) {
 
     return Math.max(negativeCount, positiveCount);
 };
+
+
+

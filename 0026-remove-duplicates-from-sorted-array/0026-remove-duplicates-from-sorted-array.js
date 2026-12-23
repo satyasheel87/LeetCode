@@ -12,6 +12,10 @@ var removeDuplicates = function (nums) {
             j++
         }
     }
-    
+
     return j
 };
+
+
+
+
